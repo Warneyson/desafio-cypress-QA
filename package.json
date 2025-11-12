@@ -1,0 +1,13 @@
+
+{
+  "name": "desafio-cypress-qa",
+  "version": "1.0.0",
+  "description": "Desafio prático de testes automatizados com Cypress",
+  "scripts": {
+    "test": "cypress run",
+    "cypress:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.0.0"
+  }
+}
