@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Desafio Cypress QA
 
@@ -36,3 +37,7 @@ npm test
 | Checkout com campos obrigatórios vazios | Valida regras e mensagens de erro.                |
 
 ```
+=======
+# desafio-cypress-QA
+Desafio Automação em Cypress 
+>>>>>>> b0cd536b06517117716627bff014ecf2bbd3bce9
